@@ -1,4 +1,4 @@
-# Terraform files to ignore
+# Terraform
 .terraform/
 .terraform.lock.hcl
 *.tfstate
